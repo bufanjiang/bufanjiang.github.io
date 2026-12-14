@@ -10,7 +10,7 @@ nav_order: 2
 
 <div class="research-item">
   <h3>What Economists Say They Study: Field Labels, JEL Codes, and the Measurement of Research</h3>
-  <p class="research-meta">Bufan Jiang, under peer review at _Scientometrics_</p>
+  <p class="research-meta">Bufan Jiang, under peer review at <strong><em>Scientometrics</em></strong></p>
   <details>
     <summary>Show abstract</summary>
     <div class="research-abstract">
